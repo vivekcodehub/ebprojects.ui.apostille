@@ -1,0 +1,13 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<rect width="40" height="40" rx="8" fill="#F8EFEC"/>
+<use xlink:href="#stroke0_498_436" stroke="#994137"/>
+<use xlink:href="#stroke0_498_436" stroke="url(#paint0_radial_498_436)"/>
+<defs>
+<radialGradient id="paint0_radial_498_436" cx="0" cy="0" r="1" gradientTransform="matrix(-8.94751e-07 -19.7215 -14.6213 1.58921e-05 20 31.9118)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#773028"/>
+<stop offset="0.72" stop-color="#994137"/>
+<stop offset="1" stop-color="#C66659"/>
+</radialGradient>
+<path id="stroke0_498_436" d="M18.3331 25.0005V19.1668M21.6664 25.0005V19.1668M24.9996 25.0005V19.1668M12.5 28.334H27.4995M14.9999 25.0005V19.1668M19.2665 11.8315C19.4952 11.7204 19.7462 11.6631 20.0004 11.664C20.2546 11.6649 20.5053 11.7239 20.7332 11.8365L27.288 15.0425C27.6846 15.2367 27.5463 15.8334 27.1046 15.8334H12.8951C12.4534 15.8334 12.3159 15.2367 12.7117 15.0425L19.2665 11.8315Z" stroke-width="1.8" stroke-linecap="round"/>
+</defs>
+</svg>

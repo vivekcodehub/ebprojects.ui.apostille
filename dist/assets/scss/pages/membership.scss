@@ -1,52 +1,447 @@
 .membership-hero {
-    /* Gradient matches the dark reddish-brown tones in the UI screenshot */
-    background: radial-gradient(circle at center, #9c4c44 0%, #7c2c24 100%);
-    min-height: 80vh;
+    background:
+        radial-gradient(1200px 400px at top center, #b4635a 0%, transparent 90%),
+        #994137;
+
+    min-height: 70vh;
     display: flex;
     align-items: center;
     justify-content: center;
     padding: 100px 0;
     text-align: center;
     color: #ffffff;
+}
 
-    .hero-content {
-        max-width: 900px;
-        margin: 0 auto;
+.hero-logo-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .hero-logo {
+        max-width: 350px;
+        /* Adjust based on your original logo file size */
+        height: auto;
+        /* Filter can be used if you need to make the logo pop against the dark red */
+        filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.1));
+    }
+}
+
+
+.hero-content {
+    max-width: 900px;
+    margin: 0 auto;
+
+    h1 {
+        font-family: "Averia Serif Libre", serif;
+        /* Matching the serif font in screenshot */
+        font-size: 3rem;
+        font-weight: 700;
+        margin-bottom: 2.5rem;
+        line-height: 1.1;
+    }
+
+    .hero-text {
+        font-family: "Manrope", sans-serif;
+        font-size: 1.15rem;
+        line-height: 1.7;
+        margin-bottom: 2rem;
+        opacity: 0.95;
+        font-weight: 400;
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+    }
+}
+
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .membership-hero {
+        padding: 48px 20px;
 
         h1 {
-            font-family: 'Averia Serif Libre', serif; /* Matching the serif font in screenshot */
-            font-size: 4rem;
-            font-weight: 700;
-            margin-bottom: 2.5rem;
-            line-height: 1.1;
+            font-size: 2.5rem;
         }
 
         .hero-text {
-            font-family: 'Inter', sans-serif;
-            font-size: 1.15rem;
-            line-height: 1.7;
-            margin-bottom: 2rem;
-            opacity: 0.95;
-            font-weight: 400;
-            
-            &:last-child {
-                margin-bottom: 0;
+            font-size: 1rem;
+        }
+    }
+}
+
+
+// .header__wrapper {
+//     padding: 12px 0;
+//     position: fixed;
+//     top: 0;
+//     width: 100%;
+//     z-index: 1024;
+//     transition: all 0.3s ease-in-out;
+
+//     @media screen and (max-width:991px) {
+//         background: #fff;
+//         padding: 12px 16px;
+//     }
+
+//     .nav_header {
+//         display: flex;
+//         justify-content: center;
+//         align-items: center;
+
+//         @media screen and (max-width:991px) {
+//             flex-direction: column;
+//         }
+
+
+//         .brand {
+//             display: flex;
+//             align-items: center;
+//             flex-shrink: 0;
+//         }
+
+//         .brand img {
+//             width: 250px;
+//             height: auto;
+//         }
+
+//         @media screen and (max-width: 991px) {
+//             .brand img {
+//                 width: 200px;
+//             }
+//         }
+
+//         img {
+//             width: 20%;
+//             height: 100%;
+//         }
+
+//         span {
+//             font-size: 32px;
+//             font-weight: 700;
+//             font-family: "Averia Serif Libre", serif;
+//             line-height: 120%;
+//             letter-spacing: -2px;
+//             color: #994137;
+
+//             @media screen and (max-width:767px) {
+//                 font-size: 24px;
+//             }
+//         }
+//     }
+
+
+// }
+
+/* Section 2 */
+
+.membership-benefits {
+    background: #994137;
+    padding: 0 0 80px 0;
+}
+
+.benefits-title {
+    text-align: center;
+    color: #fff;
+    font-family: "Averia Serif Libre", serif;
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+    font-weight: 600;
+}
+
+.benefit-card {
+    background: #f4f4f4;
+    padding: 40px;
+    border-radius: 8px;
+    margin-bottom: 40px;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.benefit-card h3 {
+    font-family: "Averia Serif Libre", serif;
+    font-weight: bold;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.benefit-card p {
+    font-family: "Manrope", sans-serif;
+    font-size: 1rem;
+    font-weight: medium;
+    line-height: 1.6;
+}
+
+.benefit-card ul {
+    font-family: "Manrope", sans-serif;
+    font-size: 1rem;
+    font-weight: medium;
+    margin: 15px 0;
+    padding-left: 20px;
+}
+
+.benefit-card li {
+    font-family: "Manrope", sans-serif;
+    font-size: 1rem;
+    font-weight: medium;
+    margin-bottom: 8px;
+}
+
+.benefit-footer {
+    font-family: "Manrope", sans-serif;
+    font-size: 1rem;
+    font-weight: medium;
+    margin-top: 15px;
+}
+
+/* Mobile Responsiveness */
+
+@media (max-width: 768px) {
+    .benefits-title {
+        font-size: 32px;
+    }
+
+    .benefit-card {
+        padding: 25px;
+    }
+
+    .benefit-card h3 {
+        font-size: 20px;
+    }
+}
+
+.benefit-card {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Section 3 */
+
+.member-requirements {
+    background-color: #ffffff;
+    /* White background as per your screenshot */
+    padding: 100px 0;
+
+    .requirements-wrapper {
+        display: flex;
+        // gap: 80px;
+        /* Space between header and list */
+        align-items: flex-start;
+    }
+
+    .requirements-header {
+        flex: 1;
+        /* Left side takes roughly half */
+
+        .section-title {
+            font-family: 'Averia Serif Libre', serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #000;
+            margin-bottom: 20px;
+        }
+
+        .sub-lead {
+            font-family: "Manrope", sans-serif;
+            font-size: 1rem;
+            font-weight: medium;
+            color: #333;
+        }
+    }
+
+    .requirements-body {
+        flex: 1.2;
+        /* Right side slightly wider for readability */
+
+        .custom-number-list {
+            list-style: none;
+            counter-reset: req-counter;
+            padding-left: 0;
+
+            li {
+                counter-increment: req-counter;
+                display: flex;
+                font-family: "Manrope", sans-serif;
+                font-size: 1rem;
+                font-weight: medium;
+                line-height: 1.6;
+                margin-bottom: 20px;
+                color: #222;
+
+                &::before {
+                    content: counter(req-counter) ". ";
+                    // font-weight: 600;
+                    margin-right: 12px;
+                    white-space: nowrap;
+                }
+            }
+        }
+
+        .disclaimer {
+            margin-top: 40px;
+            font-family: "Manrope", sans-serif;
+            font-size: 1rem;
+            font-weight: medium;
+            color: #444;
+            line-height: 1.5;
+        }
+    }
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 991px) {
+    .member-requirements {
+        padding: 60px 0;
+
+        .requirements-wrapper {
+            flex-direction: column;
+            /* Stack vertically on tablets and mobile */
+            // gap: 0px;
+        }
+
+        .requirements-header .section-title {
+            font-size: 32px;
+        }
+    }
+}
+
+/* Section 4 */
+
+.document-flow {
+    background-color: #ffffff;
+    /* Matches white background in reference */
+    padding: 100px 0;
+
+    .flow-wrapper {
+        display: flex;
+        gap: 80px;
+        align-items: flex-start;
+    }
+
+    .flow-header {
+        flex: 1;
+
+        .section-title {
+            font-family: 'Averia Serif Libre', serif;
+            /* Branding font */
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #000;
+            margin-bottom: 0;
+            line-height: 1.1;
+        }
+    }
+
+    .flow-body {
+        flex: 1.2;
+
+        .custom-number-list {
+            list-style: none;
+            counter-reset: flow-counter;
+            padding-left: 0;
+
+            li {
+                counter-increment: flow-counter;
+                display: flex;
+                font-family: "Manrope", sans-serif;
+                font-size: 1rem;
+                font-weight: medium;
+                line-height: 1.6;
+                margin-bottom: 25px;
+                color: #000;
+
+                &::before {
+                    content: counter(flow-counter) ". ";
+                    font-weight: 400;
+                    /* Regular weight for numbers as per reference */
+                    margin-right: 15px;
+                    white-space: nowrap;
+                }
             }
         }
     }
 }
 
-/* Mobile Responsiveness */
-@media (max-width: 768px) {
-    .membership-hero {
-        padding: 60px 20px;
-        
-        h1 {
-            font-size: 2.5rem;
+/* --- Responsive Layout --- */
+@media (max-width: 991px) {
+    .document-flow {
+        padding: 60px 0;
+
+        .flow-wrapper {
+            flex-direction: column;
+            /* Stack vertically on mobile/tablet */
+            gap: 30px;
         }
-        
-        .hero-text {
-            font-size: 1rem;
+
+        .flow-header .section-title {
+            font-size: 32px;
         }
     }
+}
+
+/* Section 5 */
+
+.termination-section {
+    margin-left: 150px;
+    margin-right: 150px;
+    padding: 60px 60px 60px 60px;
+    background: #f3efed;
+}
+
+.termination-title {
+    font-family: "Averia Serif Libre", serif;
+    font-size: 2.5rem;
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+
+.termination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.termination-card {
+    background: #f7f3f2;
+    border: 1px solid #e3d8d5;
+    padding: 35px;
+    border-radius: 8px;
+    font-family: "Manrope", sans-serif;
+    font-size: 1rem;
+    font-weight: medium;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+
+    .termination-section{
+    margin-left: 0;
+    margin-right: 0;
+    }
+
+    .termination-title {
+        font-size: 32px;
+    }
+
+    .termination-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .termination-card {
+        padding: 25px;
+        font-size: 16px;
+    }
+}
+
+.termination-card {
+    transition: all 0.3s ease;
+}
+
+.termination-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
 }

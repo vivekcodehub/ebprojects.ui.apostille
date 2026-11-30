@@ -1,0 +1,1390 @@
+// ======================================
+// Legalization Hero Section
+// ======================================
+
+.legalization__hero__wrapper {
+  background: rgba(241, 226, 222, 1);
+  padding: 120px 0 24px;
+
+  .legalization__hero__content {
+    display: grid;
+    grid-template-columns: 1fr 456px;
+    align-items: center;
+    gap: 38px;
+
+    .content {
+      .tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 5px 10px;
+        border: 1px solid rgba(231, 222, 216, 1);
+        border-radius: 30px;
+        background: rgba(255, 255, 255, 1);
+        color: #963e32;
+        font-size: 14px;
+        font-weight: 700;
+        margin-bottom: 16px;
+
+        .tag-icon {
+          width: 14px;
+          height: 14px;
+        }
+      }
+
+      .title64 {
+        color: rgba(153, 65, 55, 1);
+        @media screen and (max-width: 767px) {
+          padding: 0;
+        }
+      }
+
+      .para {
+        font-size: 18px;
+        font-weight: 400;
+        color: rgba(94, 75, 69, 1);
+      }
+
+      .hero__actions {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+
+        .text__button {
+          display: inline-flex;
+          align-items: center;
+          gap: 7px;
+          color: rgba(153, 65, 55, 1);
+          font-size: 16px;
+          font-weight: 600;
+          text-decoration: none;
+
+          img {
+            transition: transform 0.3s ease;
+          }
+
+          &:hover img {
+            transform: translate(3px, 3px);
+          }
+        }
+      }
+    }
+
+    .image__wrapper {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 9px;
+      overflow: hidden;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: top;
+        display: block;
+      }
+    }
+  }
+}
+
+// ======================================
+// Legalization Process Section
+// ======================================
+
+.legalization__process__wrapper {
+  padding: 30px 0 28px;
+
+  background: rgba(153, 65, 55, 1);
+
+  .process__description {
+    color: rgba(255, 255, 255, 1);
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 14px;
+  }
+
+  .process__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+
+    .process__card {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      min-height: 50px;
+      padding: 12px 16px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.1);
+
+      .process__icon {
+        width: 40px;
+        height: 40px;
+      }
+
+      p {
+        color: rgba(255, 255, 255, 1);
+        font-size: 14px;
+        line-height: 1.4;
+        margin: 0;
+      }
+    }
+  }
+}
+
+// ======================================
+// Document Legalization Section
+// ======================================
+
+.document__legalization__wrapper {
+  padding: 40px 0 55px;
+  background: #fdfaf8;
+
+  .legalization__content__grid {
+    display: grid;
+    grid-template-columns: 520px 1fr;
+    gap: 45px;
+    margin: 34px 0 18px 0;
+
+    .content__highlight {
+      p {
+        color: #292525;
+        font-size: 26px;
+        font-weight: 600;
+        line-height: 1.4;
+        margin: 0;
+      }
+    }
+
+    .content__description {
+      p {
+        color: rgba(97, 89, 84, 1);
+        font-size: 16px;
+        line-height: 1.6;
+        margin-bottom: 12px;
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+
+  // Requirements Box
+
+  .legalization__requirements {
+    background: rgba(250, 241, 240, 1);
+    padding: 22px 20px;
+    margin-bottom: 18px;
+
+    h3 {
+      color: rgba(30, 30, 30, 1);
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .requirements__grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+
+      ul {
+        padding-left: 12px;
+        margin: 0;
+
+        li {
+          color: rgba(97, 89, 84, 1);
+          font-size: 14px;
+          line-height: 1.8;
+          margin-bottom: 8px;
+          list-style: disc;
+          &:last-child {
+            margin-bottom: 0;
+          }
+        }
+      }
+    }
+  }
+
+  .legalization__footer__text {
+    color: rgba(97, 89, 84, 1);
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+  }
+}
+
+// ======================================
+// Responsive Design
+// ======================================
+
+@media (max-width: 991px) {
+  .legalization__process__wrapper {
+    .process__grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .legalization__hero__wrapper {
+    padding: 40px 0;
+
+    .legalization__hero__content {
+      grid-template-columns: 1fr;
+      gap: 28px;
+
+      .content {
+        max-width: 100%;
+
+        .title48 {
+          font-size: 34px;
+        }
+      }
+
+      .image__wrapper {
+        height: 320px;
+      }
+    }
+  }
+
+  .legalization__process__wrapper {
+    padding: 30px 0;
+
+    .process__grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .document__legalization__wrapper {
+    padding: 40px 0;
+
+    .legalization__content__grid {
+      grid-template-columns: 1fr;
+      gap: 18px;
+
+      .content__highlight {
+        p {
+          font-size: 17px;
+        }
+      }
+    }
+
+    .legalization__requirements {
+      .requirements__grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .legalization__hero__wrapper {
+    .legalization__hero__content {
+      .content {
+        .title48 {
+          font-size: 30px;
+        }
+
+        .hero__actions {
+          flex-wrap: wrap;
+          gap: 14px;
+        }
+      }
+
+      .image__wrapper {
+        height: 270px;
+      }
+    }
+  }
+}
+
+// ==========================================
+// COMMON SECTION STYLES
+// ==========================================
+
+.section__tag {
+  color: #a34538;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+}
+
+.title36 {
+  color: #262322;
+  font-family: Georgia, serif;
+  font-size: 28px;
+  line-height: 1.25;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.section__description {
+  color: rgba(97, 89, 84, 1);
+  font-size: 18px;
+  line-height: 1.65;
+  max-width: 680px;
+  margin-bottom: 20px;
+}
+
+.legalization__verifies__wrapper {
+  padding: 42px 0 48px;
+  background: #fff;
+
+  .verifies__cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-bottom: 22px;
+
+    .verifies__highlight__card {
+      padding: 22px 24px;
+      min-height: 150px;
+      background: rgba(119, 48, 40, 1);
+      border-radius: 2px;
+      color: #fff;
+
+      .card__eyebrow {
+        display: block;
+        font-size: 12px;
+        color: rgba(255, 255, 255, 1);
+        font-weight: 600;
+        margin-bottom: 12px;
+      }
+
+      h3 {
+        color: rgba(255, 255, 255, 1);
+        font-family: "Averia Serif Libre", serif;
+        font-size: 40px;
+        line-height: 1.15;
+        margin-bottom: 12px;
+      }
+
+      p {
+        color: rgba(255, 255, 255, 1);
+        font-size: 16px;
+        line-height: 1.55;
+        margin: 0;
+      }
+    }
+
+    .verifies__list__card {
+      padding: 22px 24px;
+      min-height: 150px;
+      background: rgba(253, 251, 249, 1);
+
+      h3 {
+        color: rgba(30, 30, 30, 1);
+        font-family: "Averia Serif Libre", serif;
+        font-size: 22px;
+        font-weight: 700;
+        margin-bottom: 12px;
+      }
+
+      ul {
+        padding-left: 14px;
+        margin: 0;
+
+        li {
+          list-style: disc;
+          color: rgba(97, 89, 84, 1);
+          font-size: 16px;
+          line-height: 1.9;
+        }
+      }
+    }
+  }
+
+  .verifies__example {
+    h3 {
+      color: #282321;
+      font-family: "Averia Serif Libre", serif;
+      font-size: 26px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: rgba(97, 89, 84, 1);
+      font-size: 16px;
+      line-height: 1.65;
+      margin-bottom: 10px;
+    }
+
+    ol {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 12px;
+
+      li {
+        color: rgba(30, 30, 30, 1);
+        font-size: 16px;
+        font-weight: 500;
+        line-height: 1.9;
+      }
+    }
+
+    .example__divider {
+      width: 100%;
+      height: 1px;
+      background: #eee4e0;
+      margin: 12px 0;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+.legalization__recognition__wrapper {
+  padding: 42px 0 46px;
+  background: rgba(250, 241, 240, 1);
+
+  .recognition__content__grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 45px;
+    margin-top: 18px;
+
+    .recognition__highlight {
+      h3 {
+        color: rgba(30, 30, 30, 1);
+        font-family: "Averia Serif Libre", serif;
+        font-size: 30px;
+        line-height: 1.2;
+        margin-bottom: 14px;
+      }
+
+      p {
+        color: rgba(92, 84, 79, 1);
+        font-size: 16px;
+        line-height: 1.65;
+        margin: 0;
+      }
+    }
+
+    .recognition__description {
+      p {
+        color: rgba(92, 84, 79, 1);
+        font-size: 16px;
+        line-height: 1.65;
+        margin-bottom: 14px;
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+}
+
+.legalization__comparison__wrapper {
+  padding: 42px 0 48px;
+  background: rgba(255, 255, 255, 1);
+
+  .comparison__intro {
+    color: rgba(97, 89, 84, 1);
+    font-size: 16px;
+    line-height: 1.65;
+    margin-bottom: 16px;
+  }
+
+  .comparison__cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 16px;
+
+    .comparison__card {
+      padding: 18px 20px;
+      border-radius: 5px;
+      min-height: 160px;
+
+      h3 {
+        font-family: "Averia Serif Libre", serif;
+        font-size: 24px;
+        font-weight: 700;
+        margin-bottom: 12px;
+      }
+
+      ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+
+        li {
+          font-size: 16px;
+          line-height: 1.6;
+          margin-bottom: 8px;
+
+          &:last-child {
+            margin-bottom: 0;
+          }
+        }
+      }
+
+      &--light {
+        background: rgba(250, 241, 240, 1);
+        border: 1px solid rgba(219, 207, 196, 1);
+
+        h3 {
+          color: #292321;
+        }
+
+        li {
+          color: #766d69;
+        }
+      }
+
+      &--dark {
+        background: rgba(119, 48, 40, 1);
+        h3 {
+          color: #fff;
+        }
+
+        li {
+          color: rgba(255, 255, 255, 0.9);
+        }
+      }
+    }
+  }
+
+  .comparison__footer {
+    color: rgba(97, 89, 84, 1);
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+  }
+}
+
+.legalization__stages__wrapper {
+  padding: 42px 0 48px;
+  background: rgba(253, 251, 249, 1);
+
+  .stages__cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 16px;
+
+    .stage__card {
+      padding: 18px 20px;
+      border-radius: 5px;
+      min-height: 160px;
+
+      .stage__number {
+        display: block;
+        font-family: "Averia Serif Libre", serif;
+        font-size: 40px;
+        font-weight: 700;
+        margin-bottom: 6px;
+      }
+
+      h3 {
+        font-family: "Averia Serif Libre", serif;
+        font-size: 24px;
+        font-weight: 700;
+        margin-bottom: 10px;
+      }
+
+      p {
+        font-size: 16px;
+        color: rgba(97, 89, 84, 1);
+        line-height: 1.6;
+        margin: 0;
+      }
+
+      &--light {
+        background: rgba(250, 241, 240, 1);
+
+        .stage__number {
+          color: #a34538;
+        }
+
+        h3 {
+          color: #292321;
+        }
+
+        p {
+          color: #766d69;
+        }
+      }
+
+      &--dark {
+        background: rgba(119, 48, 40, 1);
+
+        .stage__number,
+        h3 {
+          color: #fff;
+        }
+
+        p {
+          color: rgba(255, 255, 255, 0.95);
+        }
+      }
+    }
+  }
+
+  .stages__additional {
+    padding: 18px 20px;
+
+    h3 {
+      color: rgba(30, 30, 30, 1);
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      padding-left: 14px;
+      margin: 0;
+
+      li {
+        list-style: disc;
+        color: rgba(97, 89, 84, 1);
+        font-size: 16px;
+        line-height: 1.8;
+      }
+    }
+  }
+}
+
+.document__checklist__wrapper {
+  background: rgba(247, 243, 240, 1);
+  padding: 80px 0;
+  .sectionTag {
+    margin-bottom: 16px;
+  }
+  .title40 {
+    color: rgba(153, 65, 55, 1);
+    margin-bottom: 16px;
+  }
+  p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 160%;
+    color: rgba(97, 89, 84, 1);
+    margin-bottom: 16px;
+  }
+
+  .checklist_wrapper_flex {
+    overflow-y: auto;
+
+    .flex_wrap {
+      display: flex;
+      flex-direction: row;
+      gap: 24px;
+      white-space: nowrap;
+      .checklist_card {
+        background: rgba(255, 255, 255, 1);
+        border: 1px solid rgba(231, 222, 216, 1);
+        border-radius: 12px;
+        padding: 16px;
+        .img_wrap {
+          width: 384px;
+          height: 230px;
+          position: relative;
+          overflow: hidden;
+          border-radius: 12px;
+          @media screen and (max-width: 767px) {
+            width: 260px;
+            height: 180px;
+          }
+          img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border: 1px solid rgba(199, 122, 112, 1);
+            border-radius: 12px;
+          }
+
+          &::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+              to bottom,
+              rgba(248, 239, 236, 0) 0%,
+              rgba(248, 239, 236, 0.7) 100%
+            );
+            border-radius: 12px;
+            pointer-events: none;
+          }
+
+          h3 {
+            font-size: 22px;
+            font-weight: 700;
+            color: rgba(53, 41, 37, 1);
+            position: absolute;
+            bottom: 0;
+            left: 16px;
+            z-index: 1;
+            @media screen and (max-width: 767px) {
+              font-size: 18px;
+            }
+          }
+        }
+
+        .list {
+          margin-top: 24px;
+          padding-left: 16px;
+          li {
+            list-style: disc;
+            font-size: 16px;
+            font-weight: 400;
+            color: rgba(94, 75, 69, 1);
+            margin-bottom: 8px;
+            &:last-child {
+              margin-bottom: 0;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .notes {
+    font-size: 16px;
+    font-weight: 400;
+    color: rgba(97, 89, 84, 1);
+    margin: 16px 0 0 0;
+  }
+}
+
+// ==========================================
+// IPAD + TABLET + MOBILE
+// All sections use mobile layout
+// ==========================================
+
+@media (max-width: 1024px) {
+  // Section 02
+  .legalization__verifies__wrapper {
+    .verifies__cards {
+      grid-template-columns: 1fr;
+      gap: 14px;
+
+      .verifies__highlight__card,
+      .verifies__list__card {
+        min-height: auto;
+      }
+    }
+  }
+
+  // Section 03
+  .legalization__recognition__wrapper {
+    .recognition__content__grid {
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+  }
+
+  // Section 04
+  .legalization__comparison__wrapper {
+    .comparison__cards {
+      grid-template-columns: 1fr;
+
+      .comparison__card {
+        min-height: auto;
+      }
+    }
+  }
+
+  // Section 05
+  .legalization__stages__wrapper {
+    .stages__cards {
+      grid-template-columns: 1fr;
+
+      .stage__card {
+        min-height: auto;
+      }
+    }
+  }
+}
+
+// ==========================================
+// MOBILE
+// ==========================================
+
+@media (max-width: 767px) {
+  .section__tag {
+    font-size: 9px;
+    margin-bottom: 12px;
+  }
+
+  .title36 {
+    font-size: 25px;
+    line-height: 1.25;
+    margin-bottom: 12px;
+  }
+
+  .section__description {
+    font-size: 12px;
+    margin-bottom: 18px;
+  }
+
+  // Section 02
+  .legalization__verifies__wrapper {
+    padding: 35px 0;
+
+    .verifies__cards {
+      gap: 12px;
+
+      .verifies__highlight__card,
+      .verifies__list__card {
+        padding: 20px;
+      }
+
+      .verifies__highlight__card {
+        h3 {
+          font-size: 21px;
+        }
+      }
+
+      .verifies__list__card {
+        ul li {
+          font-size: 11px;
+        }
+      }
+    }
+
+    .verifies__example {
+      h3 {
+        font-size: 16px;
+      }
+
+      p,
+      ol li {
+        font-size: 11px;
+      }
+    }
+  }
+
+  // Section 03
+  .legalization__recognition__wrapper {
+    padding: 35px 0;
+
+    .recognition__content__grid {
+      gap: 16px;
+
+      .recognition__highlight {
+        h3 {
+          font-size: 19px;
+        }
+      }
+    }
+  }
+
+  // Section 04
+  .legalization__comparison__wrapper {
+    padding: 35px 0;
+
+    .comparison__cards {
+      gap: 12px;
+
+      .comparison__card {
+        padding: 18px;
+
+        h3 {
+          font-size: 16px;
+        }
+
+        ul li {
+          font-size: 11px;
+        }
+      }
+    }
+
+    .comparison__intro,
+    .comparison__footer {
+      font-size: 11px;
+    }
+  }
+
+  // Section 05
+  .legalization__stages__wrapper {
+    padding: 35px 0;
+
+    .stages__cards {
+      gap: 12px;
+
+      .stage__card {
+        padding: 18px;
+
+        .stage__number {
+          font-size: 24px;
+        }
+
+        h3 {
+          font-size: 15px;
+        }
+
+        p {
+          font-size: 11px;
+        }
+      }
+    }
+
+    .stages__additional {
+      padding: 18px;
+
+      h3 {
+        font-size: 12px;
+      }
+
+      ul li {
+        font-size: 11px;
+      }
+    }
+  }
+}
+
+// ==========================================
+// SMALL MOBILE
+// ==========================================
+
+@media (max-width: 480px) {
+  .title36 {
+    font-size: 23px;
+  }
+
+  .legalization__verifies__wrapper,
+  .legalization__recognition__wrapper,
+  .legalization__comparison__wrapper,
+  .legalization__stages__wrapper {
+    padding: 30px 0;
+  }
+
+  .legalization__verifies__wrapper {
+    .verifies__cards {
+      .verifies__highlight__card {
+        padding: 18px;
+
+        h3 {
+          font-size: 19px;
+        }
+      }
+
+      .verifies__list__card {
+        padding: 18px;
+      }
+    }
+  }
+}
+
+// ==========================================
+// SECTION 07 - COMMON REASONS
+// ==========================================
+
+.legalization__reasons__wrapper {
+  padding: 42px 0 44px;
+  background: rgba(119, 48, 40, 1);
+  .sectionTag {
+    margin-bottom: 16px;
+    color: rgba(255, 255, 255, 1);
+  }
+
+  .title40 {
+    color: rgba(255, 255, 255, 1);
+  }
+
+  .section__description {
+    color: rgba(255, 255, 255, 1);
+    margin-bottom: 16px;
+    max-width: 712px;
+  }
+
+  .reasons__grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 12px;
+
+    .reason__card {
+      grid-column: span 2;
+      padding: 16px 14px;
+      min-height: 136px;
+      border-radius: 7px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(231, 222, 216, 0.1);
+
+      h3 {
+        color: rgba(255, 255, 255, 1);
+        font-family: "Averia Serif Libre", serif;
+        font-size: 22px;
+        line-height: 1.3;
+        font-weight: 700;
+        margin-bottom: 9px;
+      }
+
+      p {
+        color: rgba(255, 255, 255, 1);
+        font-size: 16px;
+        line-height: 1.5;
+        margin-bottom: 4px;
+      }
+
+      ul {
+        list-style: none;
+        margin: 0;
+        padding-left: 16px;
+        li {
+          position: relative;
+
+          list-style: disc;
+          color: rgba(255, 255, 255, 1);
+          font-size: 16px;
+          line-height: 1.65;
+        }
+      }
+
+      &:nth-child(4) {
+        grid-column: 1 / span 3;
+      }
+
+      &:nth-child(5) {
+        grid-column: 4 / span 3;
+      }
+    }
+  }
+}
+
+// ==========================================
+// SECTION 08 - CHECK YOUR DESTINATION
+// ==========================================
+
+.legalization__destination__wrapper {
+  padding: 42px 0 44px;
+  background: #fff;
+
+  .destination__cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 16px;
+
+    .destination__card {
+      padding: 18px 16px;
+      min-height: 167px;
+      border-radius: 6px;
+
+      h3 {
+        font-family: "Averia Serif Libre", serif;
+        font-size: 22px;
+        line-height: 1.3;
+        font-weight: 700;
+        margin-bottom: 10px;
+        color: rgba(30, 30, 30, 1);
+      }
+
+      p {
+        font-size: 16px;
+        line-height: 1.55;
+        margin-bottom: 5px;
+        color: rgba(97, 89, 84, 1);
+      }
+
+      ul {
+        list-style: none;
+        padding-left: 16px;
+        margin: 0;
+
+        li {
+          list-style: disc;
+          position: relative;
+          padding-left: 9px;
+          font-size: 16px;
+          line-height: 1.8;
+          color: rgba(97, 89, 84, 1);
+        }
+      }
+
+      &--light {
+        background: rgba(250, 241, 240, 1);
+        border: 1px solid rgba(219, 207, 196, 1);
+
+        h3 {
+          color: #292321;
+        }
+
+        p,
+        li {
+          color: #766d69;
+        }
+      }
+
+      &--dark {
+        background: rgba(119, 48, 40, 1);
+
+        h3 {
+          color: rgba(255, 255, 255, 1);
+        }
+
+        p {
+          color: rgba(255, 255, 255, 1);
+        }
+      }
+    }
+  }
+}
+
+// ==========================================
+// SECTION 09 - COMMON MISCONCEPTIONS
+// ==========================================
+
+.legalization__misconceptions__wrapper {
+  padding: 44px 0 44px;
+  background: rgba(253, 251, 249, 1);
+
+  .misconceptions__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 16px;
+    margin-bottom: 14px;
+
+    .misconception__card {
+      padding: 24px;
+      min-height: 112px;
+      background: rgba(255, 255, 255, 1);
+      border: 1px solid rgba(219, 207, 196, 1);
+      border-radius: 6px;
+
+      h3 {
+        color: rgba(30, 30, 30, 1);
+        font-family: "Averia Serif Libre", serif;
+        font-size: 24px;
+        line-height: 1.3;
+        font-weight: 700;
+        margin-bottom: 10px;
+      }
+
+      p {
+        color: rgba(92, 84, 79, 1);
+        font-size: 16px;
+        line-height: 1.65;
+        margin: 0;
+      }
+
+      &--dark {
+        background: rgba(119, 48, 40, 1);
+        border-color: transparent;
+
+        h3 {
+          color: rgba(255, 255, 255, 1);
+        }
+
+        p {
+          color: rgba(255, 255, 255, 1);
+        }
+      }
+    }
+  }
+
+  // Practical Example
+
+  .misconceptions__example {
+    padding: 20px;
+    background: rgba(250, 241, 240, 1);
+    border-radius: 6px;
+
+    h3 {
+      color: #292321;
+      font-family: "Averia Serif Libre", serif;
+      font-size: 24px;
+      line-height: 1.4;
+      margin-bottom: 12px;
+    }
+
+    p {
+      color: rgba(97, 89, 84, 1);
+      font-size: 16px;
+      line-height: 1.7;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 16px;
+      margin: 0 0 12px;
+
+      li {
+        list-style: disc;
+        position: relative;
+        color: rgba(97, 89, 84, 1);
+        font-size: 16px;
+        line-height: 1.8;
+      }
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+// ==========================================
+// IPAD + TABLET + MOBILE
+// Breakpoint: 1024px
+// ==========================================
+
+@media (max-width: 1024px) {
+  // Section 07
+  .legalization__reasons__wrapper {
+    .reasons__grid {
+      grid-template-columns: 1fr;
+
+      .reason__card {
+        grid-column: auto;
+        min-height: auto;
+
+        &:nth-child(4),
+        &:nth-child(5) {
+          grid-column: auto;
+        }
+      }
+    }
+  }
+
+  // Section 08
+  .legalization__destination__wrapper {
+    .destination__cards {
+      grid-template-columns: 1fr;
+
+      .destination__card {
+        min-height: auto;
+      }
+    }
+  }
+
+  // Section 09
+  .legalization__misconceptions__wrapper {
+    .misconceptions__grid {
+      grid-template-columns: 1fr;
+
+      .misconception__card {
+        min-height: auto;
+      }
+    }
+  }
+}
+
+// ==========================================
+// MOBILE
+// ==========================================
+
+@media (max-width: 767px) {
+  .legalization__reasons__wrapper,
+  .legalization__destination__wrapper,
+  .legalization__misconceptions__wrapper {
+    padding: 35px 0;
+  }
+
+  .legalization__reasons__wrapper {
+    .reasons__grid {
+      gap: 10px;
+
+      .reason__card {
+        padding: 18px 16px;
+
+        h3 {
+          font-size: 16px;
+        }
+
+        p,
+        ul li {
+          font-size: 11px;
+        }
+      }
+    }
+  }
+
+  .legalization__destination__wrapper {
+    .destination__cards {
+      gap: 12px;
+
+      .destination__card {
+        padding: 20px 16px;
+
+        h3 {
+          font-size: 16px;
+        }
+
+        p,
+        ul li {
+          font-size: 11px;
+        }
+      }
+    }
+  }
+
+  .legalization__misconceptions__wrapper {
+    .misconceptions__grid {
+      gap: 10px;
+
+      .misconception__card {
+        padding: 18px 16px;
+
+        h3 {
+          font-size: 15px;
+        }
+
+        p {
+          font-size: 11px;
+        }
+      }
+    }
+
+    .misconceptions__example {
+      padding: 18px 16px;
+
+      h3 {
+        font-size: 15px;
+      }
+
+      p,
+      ul li {
+        font-size: 11px;
+      }
+    }
+  }
+}
+
+// ==========================================
+// SMALL MOBILE
+// ==========================================
+
+@media (max-width: 480px) {
+  .legalization__reasons__wrapper,
+  .legalization__destination__wrapper,
+  .legalization__misconceptions__wrapper {
+    padding: 30px 0;
+  }
+}
+
+.need__help__quote {
+  background: rgba(248, 239, 236, 1);
+  padding: 40px 0;
+  .flex_wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    @media screen and (max-width: 768px) {
+      flex-direction: column;
+    }
+    h2 {
+      color: rgba(153, 65, 55, 1);
+    }
+    p {
+      font-size: 18px;
+      font-weight: 400;
+      color: rgba(94, 75, 69, 1);
+      margin: 0;
+    }
+  }
+}

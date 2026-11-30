@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
   <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.8/dist/lenis.css">
   <link href="/assets/css/app.min.css" rel="stylesheet" />
+  <link rel="manifest" href="/manifest.json">
 
   <!-- Favicons -->
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
@@ -81,7 +82,7 @@
         <p class="subheropara">Same-Day & Next Day Apostille Service Available</p>
 
         <a href="#quote" class="co_Button ">
-          ASK A QUESTION
+          GET A QUOTE OR ASK A QUESTION
         </a>
       </div>
     </section>
@@ -561,6 +562,24 @@
 
       <form action="" id="contactForm">
         <div class="inputGroup">
+          <label for="firstName">First Name</label>
+          <input type="text" id="firstName" name="firstName" class="form-control">
+          <small class="errorMessage"></small>
+        </div>
+
+        <div class="inputGroup">
+          <label for="lastName">Last Name</label>
+          <input type="text" id="lastName" name="lastName" class="form-control">
+          <small class="errorMessage"></small>
+        </div>
+
+        <div class="inputGroup">
+          <label for="city">City</label>
+          <input type="text" id="city" name="city" class="form-control">
+          <small class="errorMessage"></small>
+        </div>
+
+        <div class="inputGroup">
           <label for="email">Your email</label>
           <input type="email" id="email" name="email" class="form-control">
           <small class="errorMessage"></small>
@@ -571,12 +590,20 @@
           <textarea name="message" rows="4" id="message" class="form-control"></textarea>
         </div>
 
+        <div class="inputGroup">
+          <label for="attachment">Attach a document (optional)</label>
+          <input type="file" id="attachment" name="attachment" class="form-control" accept=".jpg,.jpeg,.png,.gif,.pdf">
+          <small id="attachmentError" class="errorMessage"></small>
+        </div>
+
         <div class="g-recaptcha" data-sitekey="6LdMDSIsAAAAAMEpT1fPuU9ZZ0U9FrHhLKsS1sfV" data-callback="captchaVerified"
           style="margin-bottom: 32px; justify-items: anchor-center;"></div>
 
-        <button type="submit" class="co_Button">Submit</button>
+        <button type="submit" id="Button--ContactUs" class="co_Button">Submit</button>
       </form>
-
+      <div id="thankyou" class="thankyouText">
+        Thank you! Your message has been submitted.
+      </div>
     </section>
 
     <section class="compliance__wrapper">
@@ -608,8 +635,8 @@
             <div class="copyRight">
                 <ul>
                     <li>© Copyright 2026</li>
-                    <li><a href="javascript:">Terms</a></li>
-                    <li><a href="javascript:">Privacy</a></li>
+                    <li><a href="t&c.html">Terms</a></li>
+                    <!-- <li><a href="javascript:">Privacy</a></li> -->
                 </ul>
             </div>
         </div>
@@ -627,6 +654,7 @@
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
   <script src="https://unpkg.com/lenis@1.3.8/dist/lenis.min.js"></script>
   <script src="/assets/js/app.min.js"></script>
+  <script src="/assets/js/contactUs.min.js"></script>
   <script src="https://www.google.com/recaptcha/api.js" async defer></script>
 
   <script>
@@ -663,36 +691,6 @@
       });
     });
   </script>
-
-  <script>
-    document.getElementById("contactForm").addEventListener("submit", function (e) {
-
-      const emailInput = document.getElementById("email");
-      const errorMessage = emailInput.parentElement.querySelector(".errorMessage");
-
-      const emailValue = emailInput.value.trim();
-
-      // Email regex pattern
-      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-      if (emailValue === "") {
-        e.preventDefault();
-        errorMessage.textContent = "Email is required.";
-        emailInput.style.borderColor = "red";
-      }
-      else if (!emailPattern.test(emailValue)) {
-        e.preventDefault();
-        errorMessage.textContent = "Please enter a valid email address.";
-        emailInput.style.borderColor = "red";
-      }
-      else {
-        errorMessage.textContent = "";
-        emailInput.style.borderColor = "";
-      }
-
-    });
-  </script>
-
   <script>
     var swiperChooseUs = new Swiper(".chooseUsSwiper", {
       slidesPerView: 1.3,

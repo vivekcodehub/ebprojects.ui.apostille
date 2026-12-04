@@ -1,14 +1,3 @@
-// Header active
-// $(document).ready(function () {
-//   $(window).on("scroll", function () {
-//     if ($(this).scrollTop() > 10) {
-//       $(".header__wrapper").addClass("navActive");
-//     } else {
-//       $(".header__wrapper").removeClass("navActive");
-//     }
-//   });
-// });
-
 // Humbuger Toogle button
 const toggleBtn = document.getElementById("humguberBtn");
 const box = document.getElementById("humbugerMenu");
@@ -70,3 +59,52 @@ document.addEventListener("DOMContentLoaded", function () {
   }
   requestAnimationFrame(raf);
 });
+
+
+function initSectionScroll({ offset = 0, behavior = "smooth" } = {}) {
+  const scrollToId = (id) => {
+    const el = document.getElementById(decodeURIComponent(id));
+    if (!el) return false;
+    const top = el.getBoundingClientRect().top + window.scrollY - offset;
+    window.scrollTo({ top, behavior });
+    return true;
+  };
+
+  // Handle clicks on any link with a hash: "#process", "/#document", "/about#team"
+  document.addEventListener("click", (e) => {
+    const link = e.target.closest('a[href*="#"]');
+    if (!link) return;
+
+    const url = new URL(link.getAttribute("href"), window.location.href);
+    const id = url.hash.slice(1);
+    if (!id) return;
+
+    const samePage =
+      url.origin === location.origin &&
+      url.pathname.replace(/\/$/, "") === location.pathname.replace(/\/$/, "");
+
+    // Different page: let the browser navigate; the load handler scrolls there
+    if (!samePage) return;
+
+    if (scrollToId(id)) {
+      e.preventDefault();
+      history.pushState(null, "", `#${id}`);
+    }
+  });
+
+  // Arriving from another page, e.g. /about -> /#document
+  const scrollOnLoad = () => {
+    if (location.hash) {
+      setTimeout(() => scrollToId(location.hash.slice(1)), 100);
+    }
+  };
+  window.addEventListener("load", scrollOnLoad);
+
+  // Browser back/forward between hashes
+  window.addEventListener("popstate", () => {
+    if (location.hash) scrollToId(location.hash.slice(1));
+  });
+}
+
+// Usage
+initSectionScroll({ offset: 80 }); 

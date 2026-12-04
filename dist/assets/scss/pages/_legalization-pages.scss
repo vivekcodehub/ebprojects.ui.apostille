@@ -1,0 +1,477 @@
+// =====================================================================
+// Legalization pages — NEW sections only
+// (Process, Documents, Countries, Help). Everything else on these pages
+// reuses the existing legalization section classes.
+//
+// Swap these for your own variables if you have them.
+// =====================================================================
+$lp-primary: #994137;
+$lp-primary-soft: rgba(153, 65, 55, 0.08);
+$lp-dark: #1c1917;
+$lp-text: #1c1917;
+$lp-muted: #5f5a56;
+$lp-border: #e7e2dd;
+$lp-surface: #f8f5f2;
+$lp-white: #ffffff;
+$lp-radius: 16px;
+
+$lp-md: 991px;
+$lp-sm: 767px;
+
+// Shared spacing for the new sections (match your other wrappers)
+%lp-section {
+  padding: 96px 0;
+
+  @media (max-width: $lp-md) {
+    padding: 72px 0;
+  }
+
+  @media (max-width: $lp-sm) {
+    padding: 56px 0;
+  }
+
+  .sectionTag {
+    margin-bottom: 16px;
+  }
+
+  .title40 {
+    margin-bottom: 16px;
+  }
+
+  .section__description {
+    max-width: 720px;
+    color: $lp-muted;
+    margin-bottom: 40px;
+  }
+}
+
+// ---------------------------------------------------------------------
+// Process page — 8-step timeline
+// ---------------------------------------------------------------------
+.process__steps__wrapper {
+  @extend %lp-section;
+
+  .process__steps {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .process__step {
+    position: relative;
+    display: grid;
+    grid-template-columns: 64px 1fr;
+    gap: 24px;
+    padding: 32px;
+    background: $lp-white;
+    border: 1px solid $lp-border;
+    border-radius: $lp-radius;
+
+    @media (max-width: $lp-sm) {
+      grid-template-columns: 1fr;
+      gap: 16px;
+      padding: 24px;
+    }
+  }
+
+  .step__number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: $lp-primary-soft;
+    color: $lp-primary;
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  .step__body {
+    min-width: 0;
+
+    h3 {
+      font-size: 24px;
+      line-height: 1.3;
+      font-weight: 600;
+      color: $lp-text;
+      margin-bottom: 12px;
+    }
+
+    p {
+      color: $lp-muted;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      margin: 0 0 16px;
+      padding-left: 20px;
+      color: $lp-text;
+
+      li {
+        margin-bottom: 6px;
+      }
+    }
+  }
+
+  .step__label {
+    font-weight: 600;
+    color: $lp-text !important;
+    margin: 16px 0 8px !important;
+  }
+
+  .step__note {
+    margin: 16px 0 0 !important;
+    padding: 12px 16px;
+    background: $lp-surface;
+    border-left: 3px solid $lp-primary;
+    border-radius: 0 8px 8px 0;
+    color: $lp-text !important;
+  }
+
+  .step__columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+
+    @media (max-width: $lp-sm) {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+  }
+
+  .step__chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    padding: 0 !important;
+
+    li {
+      margin: 0 !important;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: $lp-primary-soft;
+      color: $lp-primary;
+      font-size: 14px;
+      font-weight: 500;
+    }
+  }
+}
+
+// ---------------------------------------------------------------------
+// Process page — workflow at a glance
+// ---------------------------------------------------------------------
+.process__glance__wrapper {
+  @extend %lp-section;
+  background: $lp-surface;
+
+  .glance__flow {
+    list-style: none;
+    margin: 0 auto;
+    padding: 0;
+    max-width: 560px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+
+    li {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 18px 24px;
+      background: $lp-white;
+      border: 1px solid $lp-border;
+      border-radius: 12px;
+      color: $lp-text;
+      font-weight: 500;
+
+      // Arrow between steps
+      &:not(:last-child) {
+        margin-bottom: 40px;
+
+        &::after {
+          content: "";
+          position: absolute;
+          left: 50%;
+          top: calc(100% + 8px);
+          width: 2px;
+          height: 24px;
+          background: $lp-primary;
+          transform: translateX(-50%);
+        }
+
+        &::before {
+          content: "";
+          position: absolute;
+          left: 50%;
+          top: calc(100% + 26px);
+          border: 6px solid transparent;
+          border-top-color: $lp-primary;
+          transform: translateX(-50%);
+        }
+      }
+
+      &:last-child {
+        background: $lp-dark;
+        border-color: $lp-dark;
+        color: $lp-white;
+
+        .glance__index {
+          background: rgba(255, 255, 255, 0.12);
+          color: $lp-white;
+        }
+      }
+    }
+  }
+
+  .glance__index {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: $lp-primary-soft;
+    color: $lp-primary;
+    font-size: 14px;
+    font-weight: 600;
+  }
+}
+
+// ---------------------------------------------------------------------
+// Documents page — extra note line inside the existing reason cards
+// ---------------------------------------------------------------------
+.legalization__reasons__wrapper {
+  .reason__card {
+    .reason__note {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid $lp-border;
+      color: $lp-muted;
+      font-size: 14px;
+    }
+  }
+}
+
+// ---------------------------------------------------------------------
+// Countries page — country guide cards
+// ---------------------------------------------------------------------
+.countries__wrapper {
+  @extend %lp-section;
+  padding: 56px 0;
+  .countries__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-top: 40px;
+
+    @media (max-width: $lp-md) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .country__card {
+    display: flex;
+    flex-direction: column;
+    padding: 32px;
+    background: $lp-white;
+    border: 1px solid $lp-border;
+    border-radius: $lp-radius;
+
+    @media (max-width: $lp-sm) {
+      padding: 24px;
+    }
+
+    h3 {
+      font-size: 24px;
+      font-weight: 600;
+      color: $lp-text;
+      margin-bottom: 8px;
+    }
+
+    > p {
+      color: $lp-muted;
+      margin-bottom: 20px;
+    }
+  }
+
+  .country__lists {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 24px;
+    margin-bottom: 20px;
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+      color: $lp-text;
+
+      li {
+        margin-bottom: 6px;
+      }
+    }
+  }
+
+  .country__label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: $lp-primary;
+  }
+
+  .country__note {
+    margin: auto 0 0;
+    padding: 12px 16px;
+    background: $lp-surface;
+    border-radius: 8px;
+    color: $lp-text;
+    font-size: 14px;
+  }
+}
+
+// ---------------------------------------------------------------------
+// Countries page — documents by country table
+// ---------------------------------------------------------------------
+.country__table__wrapper {
+  @extend %lp-section;
+  background: $lp-surface;
+
+  .country__table__scroll {
+    margin-top: 40px;
+    overflow-x: auto;
+    border: 1px solid $lp-border;
+    border-radius: $lp-radius;
+    background: $lp-white;
+  }
+
+  .country__table {
+    width: 100%;
+    min-width: 560px;
+    border-collapse: collapse;
+
+    th,
+    td {
+      padding: 16px 24px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    thead th {
+      background: $lp-dark;
+      color: $lp-white;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    tbody tr:not(:last-child) td {
+      border-bottom: 1px solid $lp-border;
+    }
+
+    tbody td:first-child {
+      width: 32%;
+      font-weight: 600;
+      color: $lp-text;
+    }
+
+    tbody td:last-child {
+      color: $lp-muted;
+    }
+  }
+
+  .country__table__note {
+    margin-top: 16px;
+    color: $lp-muted;
+    font-size: 14px;
+  }
+}
+
+// ---------------------------------------------------------------------
+// Help page — practical tips checklist
+// ---------------------------------------------------------------------
+.practical__tips__wrapper {
+  @extend %lp-section;
+  background: $lp-surface;
+
+  .tips__list {
+    list-style: none;
+    margin: 40px 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+
+    @media (max-width: $lp-sm) {
+      grid-template-columns: 1fr;
+    }
+
+    li {
+      position: relative;
+      padding: 20px 24px 20px 64px;
+      background: $lp-white;
+      border: 1px solid $lp-border;
+      border-radius: 12px;
+      color: $lp-text;
+      font-weight: 500;
+
+      // Check mark
+      &::before {
+        content: "✓";
+        position: absolute;
+        left: 20px;
+        top: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        background: $lp-primary;
+        color: $lp-white;
+        font-size: 14px;
+        font-weight: 700;
+        transform: translateY(-50%);
+      }
+    }
+  }
+
+  .tips__footer {
+    margin-top: 24px;
+    color: $lp-muted;
+  }
+}
+
+// ---------------------------------------------------------------------
+// Reused sections — small additions for the new pages
+// ---------------------------------------------------------------------
+
+// Process grid used with a heading + closing line (Process, Countries, Help)
+.legalization__process__wrapper {
+  .sectionTag {
+    margin-bottom: 16px;
+  }
+
+  .title40 {
+    margin-bottom: 16px;
+  }
+
+  .process__description--closing {
+    margin-top: 32px;
+    margin-bottom: 0;
+  }
+}
+
+// Help page: one FAQ block per question group, stacked
+.faq.faq__group + .faq.faq__group {
+  padding-top: 0;
+}

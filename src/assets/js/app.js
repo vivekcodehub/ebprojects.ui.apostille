@@ -16,31 +16,6 @@ anchorLinks.forEach((link) => {
 
 //Navbar Link Active
 document.addEventListener("DOMContentLoaded", function () {
-  const links = document.querySelectorAll(".nav_list a");
-
-  links.forEach((link) => {
-    link.addEventListener("click", function (e) {
-      e.preventDefault(); // Prevent default anchor jump
-
-      // Remove active from all
-      links.forEach((item) => item.classList.remove("active"));
-
-      // Add active to clicked
-      this.classList.add("active");
-
-      // Get target section ID from href
-      const targetId = this.getAttribute("href");
-      const targetSection = document.querySelector(targetId);
-
-      if (targetSection) {
-        targetSection.scrollIntoView({
-          behavior: "smooth",
-          block: "start",
-        });
-      }
-    });
-  });
-
   // Initialize Lenis
   const lenis = new Lenis({
     duration: 1.8, // scroll animation duration (seconds)

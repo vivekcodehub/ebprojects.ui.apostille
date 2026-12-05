@@ -35,7 +35,6 @@ document.addEventListener("DOMContentLoaded", function () {
   requestAnimationFrame(raf);
 });
 
-
 function initSectionScroll({ offset = 0, behavior = "smooth" } = {}) {
   const scrollToId = (id) => {
     const el = document.getElementById(decodeURIComponent(id));

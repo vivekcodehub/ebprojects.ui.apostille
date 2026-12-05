@@ -321,25 +321,10 @@ button {
     text-align: center;
     -webkit-transform: translateX(100%);
     transform: translateX(100%);
-    -webkit-transition: all 0.3s ease-in-out;
-    transition: all 0.3s ease-in-out;
   }
 }
 .nav_list li {
   position: relative;
-}
-@media screen and (max-width: 991px) {
-  .nav_list li::after {
-    content: "";
-    background: url(../../../assets/img/icons/stock.svg) no-repeat center center;
-    width: 100%;
-    height: 2px;
-    position: absolute;
-    bottom: -20px;
-    left: 0;
-    right: 0;
-    margin: 0 auto;
-  }
 }
 .nav_list li a {
   font-size: 16px;
@@ -351,6 +336,10 @@ button {
   .nav_list li a {
     color: #994137;
   }
+}
+.nav_list li a.active {
+  color: #994137;
+  border-bottom: 2px solid;
 }
 @media screen and (max-width: 991px) {
   .nav_list li:last-child::after {
@@ -542,7 +531,33 @@ button {
     max-width: 260px;
   }
 }
-.hero__banner__wrapper .contents .tag {
+.hero__banner__wrapper .contents .flex_contact {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  margin: 0 auto;
+  gap: 12px;
+  width: -webkit-fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+}
+@media screen and (max-width: 768px) {
+  .hero__banner__wrapper .contents .flex_contact {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    padding: 0 12px;
+    margin-bottom: 16px;
+  }
+}
+.hero__banner__wrapper .contents .flex_contact .tag {
   font-size: 1.25rem;
   font-weight: bold;
   color: #fff;
@@ -557,9 +572,9 @@ button {
   height: fit-content;
   margin: 16px auto 12px auto;
 }
-@media screen and (max-width: 767px) {
-  .hero__banner__wrapper .contents .tag {
-    margin: 16px auto 16px auto;
+@media screen and (max-width: 768px) {
+  .hero__banner__wrapper .contents .flex_contact .tag {
+    margin: 0 auto 0 auto;
   }
 }
 .hero__banner__wrapper .contents h1 {
@@ -666,7 +681,7 @@ button {
   }
 }
 .about__wrapper .content {
-  background: #FDFBF9;
+  background: #fdfbf9;
   padding: 80px 56px;
   border-radius: 4px;
   position: relative;
@@ -769,7 +784,7 @@ button {
   line-height: 150%;
   color: #000;
   border-radius: 4px;
-  border: 1px solid #E4E4E7;
+  border: 1px solid #e4e4e7;
   text-align: left;
 }
 @media screen and (max-width: 991px) {
@@ -879,8 +894,8 @@ button {
 
 .works__wrapper {
   padding: 120px 0 80px 0;
-  background: -webkit-gradient(linear, left top, left bottom, from(rgba(253, 251, 249, 0)), to(#FAF1F0));
-  background: linear-gradient(180deg, rgba(253, 251, 249, 0) 0%, #FAF1F0 100%);
+  background: -webkit-gradient(linear, left top, left bottom, from(rgba(253, 251, 249, 0)), to(#faf1f0));
+  background: linear-gradient(180deg, rgba(253, 251, 249, 0) 0%, #faf1f0 100%);
 }
 @media screen and (max-width: 767px) {
   .works__wrapper {
@@ -923,7 +938,7 @@ button {
 }
 
 .plan__pricing__wrapper {
-  background: #FDFBF9;
+  background: #fdfbf9;
   padding: 120px 0 80px 0;
 }
 @media screen and (max-width: 767px) {
@@ -959,8 +974,8 @@ button {
   }
 }
 .plan__pricing__wrapper .pricingCard_flex .pricingCard .inner {
-  background: -webkit-gradient(linear, left top, left bottom, from(#fff), to(#FAF1F0));
-  background: linear-gradient(180deg, #fff 0%, #FAF1F0 100%);
+  background: -webkit-gradient(linear, left top, left bottom, from(#fff), to(#faf1f0));
+  background: linear-gradient(180deg, #fff 0%, #faf1f0 100%);
   padding: 24px;
   border-radius: 4px;
   -webkit-transition: background 0.3s ease-in-out;
@@ -1045,7 +1060,7 @@ button {
 
 .pricingGuide__wrapper {
   padding: 80px 0;
-  background: #FDFBF9;
+  background: #fdfbf9;
 }
 @media screen and (max-width: 767px) {
   .pricingGuide__wrapper {
@@ -1066,7 +1081,7 @@ button {
   gap: 16px;
 }
 .pricingGuide__wrapper .card__grid .gudieCard {
-  background: linear-gradient(135deg, #fff 0%, #FAF1F0 100%);
+  background: linear-gradient(135deg, #fff 0%, #faf1f0 100%);
   border: 1px solid #e6dede;
   border-radius: 14px;
   padding: 24px 32px;
@@ -1133,7 +1148,7 @@ button {
   width: 100%;
 }
 .pricingGuide__wrapper .card__grid .empty {
-  background: linear-gradient(280deg, #fff 0%, #FAF1F0 100%);
+  background: linear-gradient(280deg, #fff 0%, #faf1f0 100%);
 }
 @media screen and (max-width: 1024px) {
   .pricingGuide__wrapper .card__grid .empty {
@@ -1168,7 +1183,7 @@ button {
   margin: 0 auto;
 }
 .faq__item {
-  border-bottom: 1px solid #E5D9D8;
+  border-bottom: 1px solid #e5d9d8;
 }
 .faq__question {
   width: 100%;
@@ -1212,7 +1227,7 @@ button {
   font-size: 14px;
 }
 .faq__item.active {
-  background: #E8E8E8;
+  background: #e8e8e8;
 }
 .faq__item.active .faq__answer {
   max-height: 200px;
@@ -1410,8 +1425,8 @@ button {
   margin-bottom: 8px;
 }
 .quote__form__wrapper form .inputGroup .form-control {
-  background: #F2F2F2;
-  border: 1px solid #E6E6E6;
+  background: #f2f2f2;
+  border: 1px solid #e6e6e6;
 }
 .quote__form__wrapper form .inputGroup .form-control:focus {
   outline: none;
@@ -1446,7 +1461,7 @@ button {
   left: 50%;
   -webkit-transform: translateX(-50%);
   transform: translateX(-50%);
-  background: #9C3E2C;
+  background: #9c3e2c;
   padding: 12px 24px;
   border-radius: 8px;
   -webkit-box-shadow: 0px 9px 9px 0px rgba(0, 0, 0, 0.02);
@@ -1496,7 +1511,7 @@ button {
   margin: 0;
 }
 .sausage__wrapper .flex_wrap .tab_buttons {
-  background: #F1F2F4;
+  background: #f1f2f4;
   border-radius: 8px;
   padding: 8px;
 }
@@ -1505,7 +1520,7 @@ button {
   font-size: 16px;
   font-weight: bold;
   line-height: 140%;
-  color: #081F42;
+  color: #081f42;
   border-radius: 8px;
 }
 .sausage__wrapper .flex_wrap .tab_buttons .tabBtn.active {
@@ -1537,7 +1552,7 @@ button {
   }
 }
 .sausage__wrapper .tabContent .sausage_card .flexTag .flagTag {
-  background: #F7F8F9;
+  background: #f7f8f9;
   border-radius: 8px;
   padding: 6px;
   display: -webkit-box;
@@ -1561,7 +1576,7 @@ button {
   font-size: 16px;
   font-weight: 500;
   line-height: 130%;
-  color: #616F86;
+  color: #616f86;
 }
 @media screen and (max-width: 767px) {
   .sausage__wrapper .tabContent .sausage_card .flexTag .flagTag span {
@@ -1572,7 +1587,7 @@ button {
   font-size: 24px;
   font-weight: bold;
   line-height: 130%;
-  color: #081F42;
+  color: #081f42;
 }
 @media screen and (max-width: 767px) {
   .sausage__wrapper .tabContent .sausage_card h4 {
@@ -1584,7 +1599,7 @@ button {
   font-size: 16px;
   font-weight: 500;
   line-height: 140%;
-  color: #616F86;
+  color: #616f86;
   margin: 0;
 }
 @media screen and (max-width: 767px) {
@@ -1798,7 +1813,7 @@ button {
   left: 16px;
 }
 .fun__time__section .outer_flex .inner_flex .card_fun .funTag span {
-  color: #616F86;
+  color: #616f86;
   font-size: 16px;
   font-weight: 500;
   line-height: 130%;
@@ -1813,16 +1828,16 @@ button {
   }
 }
 .good__sausage__wrapper .grandient_wrap {
-  background: -webkit-gradient(linear, left top, right top, from(#E65005), to(#FFE1D6));
-  background: linear-gradient(to right, #E65005, #FFE1D6);
+  background: -webkit-gradient(linear, left top, right top, from(#e65005), to(#ffe1d6));
+  background: linear-gradient(to right, #e65005, #ffe1d6);
   padding: 24px 34px 24px 68px;
   border-radius: 24px;
 }
 @media screen and (max-width: 991px) {
   .good__sausage__wrapper .grandient_wrap {
     padding: 32px 16px 120px 16px;
-    background: -webkit-gradient(linear, left top, left bottom, from(#E65005), to(#FFE1D6));
-    background: linear-gradient(to bottom, #E65005, #FFE1D6);
+    background: -webkit-gradient(linear, left top, left bottom, from(#e65005), to(#ffe1d6));
+    background: linear-gradient(to bottom, #e65005, #ffe1d6);
     position: relative;
   }
 }
